@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#061a3a">
+<title>Corporate Transformation Programmes | Life Dynamics Training</title>
+<meta name="description" content="Team building, Affinity and Alignment, transformative personal leadership, corporate firewalks and customised solutions, delivered on cognitive, emotional and experiential levels.">
+<meta name="author" content="Life Dynamics Training">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corporate Transformation Programmes | Life Dynamics Training">
+<meta property="og:description" content="Team building, Affinity and Alignment, transformative personal leadership, corporate firewalks and customised solutions, delivered on cognitive, emotional and experiential levels.">
+<meta property="og:image" content="./assets/gateway-woman-wide.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: {DEFAULT:'#0a3c82', 50:'#eef4fc', 100:'#d6e4f7', 200:'#adc8ee', 300:'#7aa5e0', 400:'#3f78c9', 500:'#1a56a8', 600:'#0a3c82', 700:'#0a326b', 800:'#0a2a58', 900:'#081f42'},
+        accent:  {DEFAULT:'#da2727', 50:'#fdeeee', 100:'#fad4d4', 200:'#f4a9a9', 300:'#ec7575', 400:'#e44a4a', 500:'#da2727', 600:'#b81d1d', 700:'#931919', 800:'#761818', 900:'#5c1414'},
+        ember:   {DEFAULT:'#ff8a3d', 300:'#ffb27a', 500:'#ff8a3d', 600:'#f06a1a'},
+        ink:     {DEFAULT:'#061a3a', 900:'#030f24', 800:'#061a3a', 700:'#0c2550', 600:'#1b335e', 500:'#344a72', 400:'#5a6d8f'},
+        mist:    {DEFAULT:'#f5f7fb', dark:'#e3e9f3'}
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans:    ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family:"Plus Jakarta Sans", system-ui, sans-serif; color:#1b335e; background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4,.font-display { font-family:Fraunces, Georgia, serif; letter-spacing:-.015em; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(40px) } to { opacity:1; transform:translateY(0) } }
+  @keyframes spinSlow { to { transform:rotate(360deg) } }
+  @keyframes dash { to { stroke-dashoffset:-24 } }
+  @keyframes flow { to { stroke-dashoffset:-400 } }
+  @keyframes shimmer { from { background-position:0 0 } to { background-position:200px 0 } }
+  @keyframes pulseRing { 0% { box-shadow:0 0 0 0 rgba(218,39,39,.5) } 70% { box-shadow:0 0 0 18px rgba(218,39,39,0) } 100% { box-shadow:0 0 0 0 rgba(218,39,39,0) } }
+  @keyframes floaty { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-10px) } }
+  @keyframes scrollDot { 0% { transform:translateY(0); opacity:1 } 80% { transform:translateY(14px); opacity:0 } 100% { opacity:0 } }
+  @keyframes blink { 0%,100% { opacity:1 } 50% { opacity:.25 } }
+  @keyframes rise { 0% { transform:translateY(0) scale(1); opacity:0 } 10% { opacity:1 } 100% { transform:translateY(-420px) scale(.3); opacity:0 } }
+  @keyframes glowPulse { 0%,100% { opacity:.75; transform:translate(-50%,-50%) scale(1) } 50% { opacity:1; transform:translate(-50%,-50%) scale(1.06) } }
+  @keyframes spinCenter { from { transform:translate(-50%,-50%) rotate(0deg) } to { transform:translate(-50%,-50%) rotate(360deg) } }
+  @keyframes drawIn { from { stroke-dashoffset:1200 } to { stroke-dashoffset:0 } }
+  @keyframes coal { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+  @keyframes walk { 0% { left:0%; opacity:0 } 8% { opacity:1 } 92% { opacity:1 } 100% { left:96%; opacity:0 } }
+  @keyframes marquee { from { transform:translateX(0) } to { transform:translateX(-50%) } }
+  .fade-up { animation: fadeUp .9s cubic-bezier(.22,1,.36,1) both; }
+  .d1 { animation-delay:.1s } .d2 { animation-delay:.25s } .d3 { animation-delay:.4s } .d4 { animation-delay:.55s } .d5 { animation-delay:.7s }
+
+  .reveal { opacity:0; transform:translateY(36px); transition: opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1); }
+  .reveal.in { opacity:1; transform:none; }
+  .reveal.r2 { transition-delay:.1s } .reveal.r3 { transition-delay:.2s } .reveal.r4 { transition-delay:.3s }
+
+  .grad-text { background:linear-gradient(90deg,#0a3c82 0%,#5a3b8c 50%,#da2727 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .glow-text { background:linear-gradient(90deg,#ffd2a6 0%,#ff8a3d 45%,#ff5a4a 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .grad-bg { background:linear-gradient(135deg,#da2727 0%,#e24a2c 55%,#ff8a3d 100%); }
+  .navy-bg { background:linear-gradient(135deg,#1a56a8 0%,#0a3c82 55%,#081f42 100%); }
+
+  /* Signature motif: light through the gate + rising embers */
+  .grid-tex { background-image:radial-gradient(rgba(255,178,122,.13) 1px, transparent 1.4px); background-size:26px 26px; }
+  .grid-tex-light { background-image:radial-gradient(rgba(10,60,130,.10) 1px, transparent 1.4px); background-size:24px 24px; }
+  .embers { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+  .embers span { position:absolute; bottom:-10px; width:5px; height:5px; border-radius:50%; background:radial-gradient(circle,#ffd2a6 0%,#ff8a3d 45%,rgba(255,90,74,0) 70%); animation:rise linear infinite; }
+  .ring-deco { position:absolute; pointer-events:none; animation:spinSlow 90s linear infinite; }
+  .parallax-band { background-size:cover; background-position:center; background-attachment:fixed; }
+  @media (max-width:768px) { .parallax-band { background-attachment:scroll; } }
+
+  .hero-sky { background:radial-gradient(ellipse 60% 55% at 72% 46%, rgba(255,138,61,.35) 0%, rgba(218,39,39,.16) 30%, rgba(6,26,58,0) 62%), linear-gradient(160deg,#030f24 0%,#061a3a 45%,#0c2550 100%); }
+  .hero-fade { height:120px; background:linear-gradient(to bottom, rgba(255,255,255,0), #fff); pointer-events:none; }
+
+  /* Torii gate */
+  .gate-wrap { position:relative; width:100%; max-width:520px; aspect-ratio:1/1; margin:0 auto; }
+  .gate-sun { position:absolute; left:50%; top:52%; width:62%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; background:radial-gradient(circle, #fff3e2 0%, #ffb27a 26%, rgba(255,90,74,.55) 48%, rgba(218,39,39,0) 70%); animation:glowPulse 6s ease-in-out infinite; }
+  .gate-rays { position:absolute; left:50%; top:52%; width:118%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; background:repeating-conic-gradient(from 0deg, rgba(255,210,166,.14) 0deg 4deg, rgba(255,210,166,0) 4deg 18deg); -webkit-mask:radial-gradient(circle, #000 18%, transparent 68%); mask:radial-gradient(circle, #000 18%, transparent 68%); animation:spinCenter 120s linear infinite; }
+  .gate-svg { position:absolute; inset:0; width:100%; height:100%; }
+  .gate-svg .stroke-draw { stroke-dasharray:1200; animation:drawIn 2.6s cubic-bezier(.22,1,.36,1) both; }
+  .gate-chip { position:absolute; display:inline-flex; align-items:center; gap:.45rem; white-space:nowrap; font-size:.74rem; font-weight:700; color:#fff; padding:.5rem .85rem; border-radius:999px; background:rgba(6,26,58,.62); border:1px solid rgba(255,178,122,.35); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); animation:floaty 6s ease-in-out infinite; }
+  .gate-chip i { color:#ffb27a; }
+
+  .glass { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.15); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+  .paper-glow { position:absolute; border-radius:50%; filter:blur(90px); pointer-events:none; }
+
+  /* Nav */
+  #main-nav { transition: background .35s ease, box-shadow .35s ease, padding .35s ease; }
+  #main-nav.scrolled { background:rgba(255,255,255,.97); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); box-shadow:0 6px 30px rgba(6,26,58,.08); padding-top:.65rem; padding-bottom:.65rem; }
+  #main-nav .nav-link { color:rgba(255,255,255,.85); }
+  #main-nav .nav-link:hover { color:#ffb27a; }
+  #main-nav.scrolled .nav-link { color:#1b335e; }
+  #main-nav.scrolled .nav-link:hover { color:#da2727; }
+  #main-nav .brand-name { color:#fff; }
+  #main-nav.scrolled .brand-name { color:#061a3a; }
+  #main-nav .brand-sub { color:rgba(255,255,255,.6); }
+  #main-nav.scrolled .brand-sub { color:#da2727; }
+  #main-nav .burger-line { background:#fff; }
+  #main-nav.scrolled .burger-line { background:#061a3a; }
+  .nav-link { position:relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; width:0; height:2px; background:linear-gradient(90deg,#ff8a3d,#da2727); transition:width .3s ease; }
+  .nav-link:hover::after { width:100%; }
+  .brand-mark { background:#fff; border-radius:50%; padding:3px; box-shadow:0 4px 14px rgba(0,0,0,.18); }
+
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .45s cubic-bezier(.22,1,.36,1); }
+  #mobile-menu.open { max-height:720px; }
+  .burger-line { display:block; width:22px; height:2px; border-radius:2px; transition: transform .3s ease, opacity .3s ease; }
+  #burger.open .l1 { transform:translateY(6px) rotate(45deg); }
+  #burger.open .l2 { opacity:0; }
+  #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
+
+  /* Buttons */
+  .btn-primary { background:linear-gradient(135deg,#da2727,#e24a2c 60%,#f06a1a); color:#fff; box-shadow:0 4px 20px rgba(218,39,39,.4); transition:transform .25s ease, box-shadow .25s ease; }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(218,39,39,.55); }
+  .btn-ink { background:#0a3c82; color:#fff; box-shadow:0 4px 20px rgba(10,60,130,.3); transition:transform .25s ease, box-shadow .25s ease, background .25s ease; }
+  .btn-ink:hover { transform:translateY(-2px); background:#0a326b; box-shadow:0 8px 32px rgba(10,60,130,.4); }
+  .btn-outline { border:2px solid rgba(255,255,255,.6); color:#fff; background:rgba(6,26,58,.45); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); transition:transform .25s ease, background .25s ease, border-color .25s ease; }
+  .btn-outline:hover { transform:translateY(-2px); background:rgba(255,255,255,.1); border-color:#fff; }
+
+  .eyebrow { display:inline-flex; align-items:center; gap:.75rem; font-size:.76rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#5a6d8f; }
+  .eyebrow::before { content:''; width:42px; height:2px; background:linear-gradient(90deg,#ff8a3d,#da2727); border-radius:2px; }
+  .eyebrow.dark { color:rgba(255,255,255,.6); }
+  .section-badge { display:inline-flex; align-items:center; gap:.5rem; background:linear-gradient(135deg,#eef4fc,#fdeeee); color:#0a3c82; font-size:.76rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; padding:.4rem 1rem; border-radius:50px; border:1px solid #d6e4f7; }
+  .section-badge.dark { background:rgba(255,138,61,.1); color:#ffb27a; border:1px solid rgba(255,138,61,.32); }
+  .accent-divider { width:48px; height:3px; background:linear-gradient(90deg,#ff8a3d,#da2727); border-radius:4px; }
+
+  .card-lift { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .35s ease; }
+  .card-lift:hover { transform:translateY(-6px); box-shadow:0 24px 50px -14px rgba(10,42,88,.25); border-color:#adc8ee; }
+  .icon-tile { transition: transform .35s cubic-bezier(.22,1,.36,1); }
+  .card-lift:hover .icon-tile { transform: scale(1.08) rotate(-3deg); }
+  .num-chip { display:inline-flex; align-items:center; justify-content:center; min-width:2.4rem; height:2.4rem; border-radius:10px; font-family:Fraunces,serif; font-weight:700; color:#fff; font-size:1rem; background:linear-gradient(135deg,#1a56a8,#0a3c82); }
+
+  /* Self-check */
+  .q-card { cursor:pointer; user-select:none; transition: transform .3s ease, border-color .3s ease, background .3s ease, box-shadow .3s ease; }
+  .q-card:hover { transform:translateY(-3px); border-color:#adc8ee; }
+  .q-card .q-tick { width:30px; height:30px; border-radius:50%; border:2px solid #adc8ee; color:transparent; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:all .3s ease; }
+  .q-card[aria-pressed="true"] { border-color:#da2727; background:linear-gradient(135deg,#fff,#fdeeee); box-shadow:0 14px 30px -16px rgba(218,39,39,.55); }
+  .q-card[aria-pressed="true"] .q-tick { background:#da2727; border-color:#da2727; color:#fff; }
+  .ring-gauge circle { fill:none; }
+  .ring-gauge .rg-track { stroke:#e3e9f3; }
+  .ring-gauge .rg-val { stroke:url(#ringgrad); stroke-linecap:round; transition:stroke-dashoffset 1s cubic-bezier(.22,1,.36,1); transform:rotate(-90deg); transform-origin:50% 50%; }
+
+  /* Hub */
+  .hub { position:relative; width:100%; max-width:540px; aspect-ratio:1/1; margin:0 auto; }
+  .hub svg.links { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .hub svg.links line { stroke:url(#hubgrad); stroke-width:1.8; stroke-dasharray:5 7; animation:dash 1.6s linear infinite; }
+  .hub-center { position:absolute; left:50%; top:50%; width:36%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#fff; box-shadow:0 0 0 18px rgba(10,60,130,.08), 0 0 0 36px rgba(10,60,130,.04), 0 30px 60px -20px rgba(10,60,130,.6); }
+  .hub-node { position:absolute; width:23%; aspect-ratio:1/1; transform:translate(-50%,-50%); border-radius:50%; overflow:hidden; border:3px solid #fff; box-shadow:0 12px 30px -10px rgba(6,26,58,.4); transition:transform .3s ease, box-shadow .3s ease; }
+  .hub-node img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .hub-node span { position:absolute; inset:0; display:flex; align-items:flex-end; justify-content:center; padding-bottom:16%; text-align:center; font-size:clamp(.58rem,1.45vw,.78rem); font-weight:800; color:#fff; line-height:1.1; background:linear-gradient(to top, rgba(6,26,58,.9) 0%, rgba(6,26,58,.2) 70%); }
+  .hub-node:hover { transform:translate(-50%,-50%) scale(1.1); box-shadow:0 18px 40px -12px rgba(218,39,39,.5); }
+
+  /* Schedule bars */
+  .sched-row { display:grid; grid-template-columns:96px 1fr; align-items:center; gap:14px; }
+  .sched-track { position:relative; height:38px; border-radius:10px; background:repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 calc(12.5% - 1px), rgba(255,255,255,.12) calc(12.5% - 1px) 12.5%); }
+  .sched-bar { position:absolute; top:5px; bottom:5px; border-radius:8px; width:0; background:linear-gradient(90deg,#ff8a3d,#da2727); box-shadow:0 6px 20px -6px rgba(255,90,74,.7); transition:width 1.4s cubic-bezier(.22,1,.36,1); display:flex; align-items:center; overflow:hidden; }
+  .sched-bar b { font-size:.72rem; font-weight:700; color:#fff; padding:0 .6rem; white-space:nowrap; }
+  @media (max-width:640px) { .sched-row { grid-template-columns:70px 1fr; } .sched-bar b { font-size:.62rem; padding:0 .35rem; } }
+
+  /* World routes */
+  .routes path { fill:none; stroke-linecap:round; }
+  .routes .base { stroke:rgba(255,178,122,.22); stroke-width:2; }
+  .routes .pulse { stroke:#ff8a3d; stroke-width:3; stroke-dasharray:50 350; animation:flow 5s linear infinite; }
+  .routes .city circle.dot { fill:#ffb27a; }
+  .routes .city circle.halo { fill:none; stroke:#ff8a3d; stroke-width:2; animation:blink 2.4s ease-in-out infinite; }
+
+  /* Journey pathway */
+  .path-step { position:relative; z-index:1; }
+  .step-orb { width:150px; height:150px; border-radius:50%; overflow:hidden; position:relative; border:5px solid #fff; box-shadow:0 0 0 2px #adc8ee, 0 20px 40px -16px rgba(10,42,88,.5); transition:transform .4s cubic-bezier(.22,1,.36,1); }
+  .step-orb img { width:100%; height:100%; object-fit:cover; }
+  .path-step:hover .step-orb { transform:scale(1.06); }
+  .step-num { position:absolute; top:-6px; right:-2px; width:44px; height:44px; border-radius:50%; color:#fff; font-family:Fraunces,serif; font-weight:700; font-size:1.05rem; display:flex; align-items:center; justify-content:center; border:3px solid #fff; z-index:2; }
+  .flow-line { position:absolute; height:4px; border-radius:4px; background:linear-gradient(90deg,#adc8ee 0 50%,#da2727 50% 100%); background-size:40px 4px; animation:shimmer 2.2s linear infinite; }
+  .branch { transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+  .branch:hover { transform:translateY(-4px); border-color:#f4a9a9; box-shadow:0 16px 36px -18px rgba(218,39,39,.45); }
+
+  /* Coal bed */
+  .coalbed { position:relative; height:74px; border-radius:40px; background:radial-gradient(ellipse at 20% 60%, #ffb27a 0%, rgba(255,138,61,0) 20%), radial-gradient(ellipse at 55% 40%, #ff8a3d 0%, rgba(255,138,61,0) 22%), radial-gradient(ellipse at 85% 65%, #ffd2a6 0%, rgba(255,138,61,0) 18%), linear-gradient(90deg,#5c1414,#b81d1d 30%,#f06a1a 50%,#b81d1d 70%,#5c1414); box-shadow:0 0 50px rgba(255,90,74,.55), inset 0 0 22px rgba(0,0,0,.5); animation:coal 2.2s ease-in-out infinite; }
+  .coalbed .foot { position:absolute; top:50%; margin-top:-14px; color:#fff; font-size:1.4rem; text-shadow:0 0 12px rgba(255,255,255,.8); animation:walk 5.5s linear infinite; }
+  .ruler { display:flex; justify-content:space-between; font-size:.7rem; color:rgba(255,255,255,.55); font-weight:700; }
+
+  /* Levels rings */
+  .levels { position:relative; width:100%; max-width:440px; aspect-ratio:1/1; margin:0 auto; }
+  .levels .lv { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); border-radius:50%; display:flex; align-items:flex-start; justify-content:center; text-align:center; }
+  .levels .lv span { margin-top:5%; font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+
+  .svc-card img { transition: transform .9s cubic-bezier(.22,1,.36,1); }
+  .svc-card:hover img { transform: scale(1.07); }
+
+  .principle { transition: transform .3s ease, background .3s ease; }
+  .principle:hover { transform:translateY(-4px); background:rgba(255,138,61,.12); }
+
+  .marquee { display:flex; width:max-content; animation:marquee 70s linear infinite; }
+  .marquee:hover { animation-play-state:paused; }
+
+  .faq-item .faq-answer { max-height:0; overflow:hidden; transition:max-height .45s cubic-bezier(.22,1,.36,1); }
+  .faq-item.open .faq-answer { max-height:520px; }
+  .faq-item .chev { transition: transform .35s ease; }
+  .faq-item.open .chev { transform: rotate(180deg); }
+  .faq-item.open { border-color:#adc8ee; box-shadow:0 12px 32px -14px rgba(10,60,130,.35); }
+
+  .field { width:100%; border:1.5px solid #dbe3ef; border-radius:12px; padding:.8rem 1rem; font:inherit; font-size:.95rem; background:#fff; color:#1b335e; transition:border-color .2s ease, box-shadow .2s ease; }
+  .field:focus { outline:none; border-color:#0a3c82; box-shadow:0 0 0 4px rgba(10,60,130,.14); }
+  .label { display:block; font-size:.82rem; font-weight:700; color:#1b335e; margin-bottom:.4rem; }
+
+  .scroll-mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,.55); border-radius:14px; position:relative; }
+  .scroll-mouse::after { content:''; position:absolute; left:50%; top:7px; width:4px; height:8px; margin-left:-2px; border-radius:2px; background:#ff8a3d; animation:scrollDot 1.8s ease-in-out infinite; }
+
+  #to-top { opacity:0; pointer-events:none; transform:translateY(12px); transition:all .35s ease; }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none; }
+
+  #wa-float { position:fixed; left:22px; bottom:22px; width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:28px; box-shadow:0 4px 20px rgba(37,211,102,.4); z-index:9998; transition:transform .25s ease, box-shadow .25s ease; }
+  #wa-float:hover { transform:translateY(-3px) scale(1.04); box-shadow:0 8px 30px rgba(37,211,102,.55); }
+  #wa-float .wa-tip { position:absolute; left:66px; white-space:nowrap; background:#061a3a; color:#fff; font-size:.78rem; font-weight:600; padding:.4rem .7rem; border-radius:8px; opacity:0; transform:translateX(-6px); transition:all .25s ease; pointer-events:none; }
+  #wa-float:hover .wa-tip { opacity:1; transform:none; }
+
+  section[id] { scroll-margin-top:84px; }
+  .form-status { display:none; }
+  .form-status.show { display:block; }
+</style>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/mark-256.png">
+  </head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 py-4">
+  <div class="max-w-7xl mx-auto px-4 sm:px-5 lg:px-8 flex items-center justify-between gap-3 sm:gap-6">
+    <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0 xl:shrink-0" aria-label="Life Dynamics Training home">
+      <img src="./assets/mark-256.png" alt="Life Dynamics Training" class="brand-mark w-10 h-10 sm:w-12 sm:h-12 shrink-0">
+      <span class="leading-tight">
+        <span class="brand-name block font-display font-bold text-[1.05rem] sm:text-[1.3rem] whitespace-nowrap transition-colors">Life Dynamics Training</span>
+        <span class="brand-sub block text-[.55rem] sm:text-[.62rem] font-extrabold uppercase tracking-[.2em] whitespace-nowrap transition-colors">Knowledge is power</span>
+      </span>
+    </a>
+    <div class="hidden xl:flex items-center gap-6 text-[.9rem] font-semibold whitespace-nowrap">
+      <a href="gateway.html" class="nav-link transition-colors">Gateway</a>
+      <a href="index.html#journey" class="nav-link transition-colors">Courses</a>
+      <a href="successful-parenting.html" class="nav-link transition-colors">Parenting</a>
+      <a href="firewalk.html" class="nav-link transition-colors">Firewalk</a>
+      <a href="corporate.html" class="nav-link transition-colors">Corporate</a>
+      <a href="index.html#about" class="nav-link transition-colors">Dr Gullan</a>
+      <a href="index.html#contact" class="nav-link transition-colors">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden sm:inline-flex btn-primary rounded-full px-5 py-2.5 text-sm font-bold items-center gap-2 whitespace-nowrap"><i class="fas fa-torii-gate text-xs"></i> Reserve a seat</a>
+      <button id="burger" class="xl:hidden shrink-0 w-11 h-11 flex flex-col items-center justify-center gap-[4px]" aria-label="Open menu" aria-expanded="false">
+        <span class="burger-line l1"></span><span class="burger-line l2"></span><span class="burger-line l3"></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="xl:hidden bg-white">
+    <div class="px-5 py-4 flex flex-col gap-1 text-ink-700 font-semibold border-t border-mist-dark">
+      <a href="gateway.html" class="mobile-link py-2.5">The GATEWAY programme</a>
+      <a href="index.html#journey" class="mobile-link py-2.5">Graduate courses</a>
+      <a href="successful-parenting.html" class="mobile-link py-2.5">Successful Parenting</a>
+      <a href="firewalk.html" class="mobile-link py-2.5">Firewalk Experience</a>
+      <a href="corporate.html" class="mobile-link py-2.5">Corporate programmes</a>
+      <a href="index.html#about" class="mobile-link py-2.5">Dr Steven Gullan</a>
+      <a href="index.html#faq" class="mobile-link py-2.5">FAQ</a>
+      <a href="index.html#contact" class="mobile-link py-2.5">Contact</a>
+      <a href="#contact" class="mobile-link btn-primary rounded-full px-5 py-3 mt-2 text-center font-bold">Reserve a seat</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative min-h-[82vh] flex items-center overflow-hidden hero-sky">
+  <div class="parallax-band absolute inset-0 opacity-25" style="background-image:url('./assets/k-diversity.jpg')"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(105deg,rgba(3,15,36,.96) 0%,rgba(6,26,58,.88) 50%,rgba(6,26,58,.55) 100%)"></div>
+  <div class="grid-tex absolute inset-0 opacity-70"></div>
+  <div class="embers" aria-hidden="true"><span style="left:20%;animation-duration:10s"></span><span style="left:45%;animation-duration:12s;animation-delay:-4s"></span><span style="left:70%;animation-duration:9s;animation-delay:-2s"></span><span style="left:88%;animation-duration:11s;animation-delay:-6s"></span></div>
+  <div class="hero-fade absolute bottom-0 inset-x-0"></div>
+  <div class="relative z-20 max-w-7xl mx-auto px-5 lg:px-8 pt-32 pb-24 w-full grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-7">
+      <nav class="fade-up d1 flex items-center gap-2 text-sm text-white/60" aria-label="Breadcrumb"><a href="index.html" class="hover:text-white transition">Home</a><i class="fas fa-chevron-right text-[.6rem]"></i><span class="text-white/85">Corporate programmes</span></nav>
+      <div class="fade-up d2 mt-6 inline-flex items-center gap-2 glass rounded-full px-4 py-2 text-white/85 text-xs font-bold uppercase tracking-[.16em]"><span class="w-2 h-2 rounded-full bg-ember"></span> Corporate transformation</div>
+      <h1 class="fade-up d3 mt-6 font-display font-bold text-white text-[2.4rem] leading-[1.04] sm:text-6xl">True corporate transformation <span class="glow-text">is now a possibility.</span></h1>
+      <p class="fade-up d4 mt-6 text-lg text-white/75 max-w-2xl leading-relaxed">GATEWAY is the most powerful and lasting transformational catalyst available for any individual or organisation. It shifts culture through the profound personal transformation of the individual: naturally, spontaneously and effortlessly.</p>
+      <div class="fade-up d5 mt-9 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-primary rounded-full px-7 py-4 font-bold inline-flex items-center gap-2"><i class="fas fa-building"></i> Talk to us about your team</a>
+        <a href="tel:+27823303857" class="btn-outline rounded-full px-7 py-4 font-bold inline-flex items-center gap-2"><i class="fas fa-phone"></i> 082 330 3857</a>
+      </div>
+    </div>
+    <div class="lg:col-span-5 hidden lg:block fade-up d4">
+      <img src="./assets/k-diversity.jpg" alt="Diverse colleagues" class="w-full max-h-[520px] object-cover rounded-[28px] shadow-2xl shadow-black/40 ring-1 ring-white/15">
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHOLE ============ -->
+<section id="whole" class="relative py-24 lg:py-28 overflow-hidden">
+  <div class="grid-tex-light absolute inset-0 pointer-events-none"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <span class="eyebrow">Greater than the sum of its parts</span>
+      <h2 class="mt-5 font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink">Committed people, <span class="grad-text">solution-oriented teams.</span></h2>
+      <p class="mt-5 text-lg text-ink-400 leading-relaxed">Independent personal gain matures into an interdependent synergy. People become passionate about themselves and what they do, globally aware, and supportive of their team, department and company.</p>
+      <p class="mt-4 text-ink-400 leading-relaxed">Diversity issues, including gender and age, are resolved without negativity or pressure in a surprisingly simple process.</p>
+    </div>
+    <div id="affinity" class="reveal r2">
+      <div class="hub" style="max-width:500px">
+        <svg class="links" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="hubgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3c82"/><stop offset="1" stop-color="#da2727"/></linearGradient></defs><line x1="50" y1="50" x2="50.0" y2="11.0"/><line x1="50" y1="50" x2="72.9" y2="18.4"/><line x1="50" y1="50" x2="87.1" y2="37.9"/><line x1="50" y1="50" x2="87.1" y2="62.1"/><line x1="50" y1="50" x2="72.9" y2="81.6"/><line x1="50" y1="50" x2="50.0" y2="89.0"/><line x1="50" y1="50" x2="27.1" y2="81.6"/><line x1="50" y1="50" x2="12.9" y2="62.1"/><line x1="50" y1="50" x2="12.9" y2="37.9"/><line x1="50" y1="50" x2="27.1" y2="18.4"/></svg>
+        <div class="hub-center grad-bg"><i class="fas fa-link text-2xl"></i><span class="mt-2 font-display font-bold text-base sm:text-lg leading-tight px-2">Affinity &amp; Alignment&trade;</span></div>
+        <div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:50.0%;top:11.0%">Trust</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:72.9%;top:18.4%">Communication</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:87.1%;top:37.9%">Mutual support</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:87.1%;top:62.1%">Responsibility</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:72.9%;top:81.6%">Synergy</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:50.0%;top:89.0%">Creativity</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:27.1%;top:81.6%">Integrity</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:12.9%;top:62.1%">Respect</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:12.9%;top:37.9%">Commitment</div><div class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white border-2 border-primary-200 shadow-lg px-3 py-2 text-[.7rem] sm:text-xs font-bold text-ink whitespace-nowrap" style="left:27.1%;top:18.4%">Passion</div>
+      </div>
+      <p class="mt-6 text-center text-sm text-ink-400">When the very "human" characteristics of a team are in place, positive attributes show up naturally.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMMES ============ -->
+<section id="programmes" class="relative py-24 lg:py-28 bg-mist overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto reveal"><div class="section-badge"><i class="fas fa-layer-group text-xs"></i> Corporate programmes</div><h2 class="mt-5 font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink">Delivered on three levels: <span class="grad-text">cognitive, emotional, experiential.</span></h2><div class="accent-divider mx-auto mt-6"></div><p class="mt-6 text-lg text-ink-400">Besides GATEWAY, a range of courses and trainings is available, all customisable in delivery, content, structure and scale.</p></div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"><div class="card-lift reveal r1 rounded-[24px] bg-white border border-mist-dark overflow-hidden"><div class="relative h-48 overflow-hidden"><img src="./assets/k-team.jpg" alt="Team building" class="w-full h-full object-cover" loading="lazy"><span class="absolute left-5 bottom-5 w-11 h-11 rounded-xl navy-bg text-white flex items-center justify-center"><i class="fas fa-people-group"></i></span></div><div class="p-6"><h3 class="font-display font-bold text-xl text-ink">Team building</h3><p class="mt-2 text-sm text-ink-400 leading-relaxed">Shallow team-building exercises can deepen the divides in a group. Life Dynamics Training brings team building into the modern era with relevance, reliability and real results.</p></div></div><div class="card-lift reveal r2 rounded-[24px] bg-white border border-mist-dark overflow-hidden"><div class="relative h-48 overflow-hidden"><img src="./assets/k-leadership.jpg" alt="Transformative personal leadership" class="w-full h-full object-cover" loading="lazy"><span class="absolute left-5 bottom-5 w-11 h-11 rounded-xl grad-bg text-white flex items-center justify-center"><i class="fas fa-chess-king"></i></span></div><div class="p-6"><h3 class="font-display font-bold text-xl text-ink">Transformative personal leadership</h3><p class="mt-2 text-sm text-ink-400 leading-relaxed">Today&#x27;s demands put tremendous pressure on people to lead their lives in fulfilling ways, while time, energy, priorities and personal integrity are always at stake.</p></div></div><div class="card-lift reveal r3 rounded-[24px] bg-white border border-mist-dark overflow-hidden"><div class="relative h-48 overflow-hidden"><img src="./assets/k-firewalk.jpg" alt="Corporate firewalking" class="w-full h-full object-cover" loading="lazy"><span class="absolute left-5 bottom-5 w-11 h-11 rounded-xl navy-bg text-white flex items-center justify-center"><i class="fas fa-fire"></i></span></div><div class="p-6"><h3 class="font-display font-bold text-xl text-ink">Corporate firewalking</h3><p class="mt-2 text-sm text-ink-400 leading-relaxed">Walking over 5 m of glowing coals is a radical learning and growth experience that makes a lasting impression on a team.</p></div></div><div class="card-lift reveal r4 rounded-[24px] bg-white border border-mist-dark overflow-hidden"><div class="relative h-48 overflow-hidden"><img src="./assets/k-custom.jpg" alt="Customised outcomes and solutions" class="w-full h-full object-cover" loading="lazy"><span class="absolute left-5 bottom-5 w-11 h-11 rounded-xl grad-bg text-white flex items-center justify-center"><i class="fas fa-sliders"></i></span></div><div class="p-6"><h3 class="font-display font-bold text-xl text-ink">Customised outcomes and solutions</h3><p class="mt-2 text-sm text-ink-400 leading-relaxed">Development and transformation at every level of an organisation, challenging destructive thinking patterns, with solutions tailored to your company&#x27;s concerns.</p></div></div></div>
+  </div>
+</section>
+
+<!-- ============ ROI ============ -->
+<section id="wellness" class="relative py-24 lg:py-28 bg-ink text-white overflow-hidden">
+  <div class="grid-tex absolute inset-0 pointer-events-none"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-5 reveal">
+      <div class="section-badge dark"><i class="fas fa-heart-pulse text-xs"></i> Wellness is cultivated from within</div>
+      <h2 class="mt-5 font-display font-bold text-4xl leading-[1.05]">A return on your <span class="glow-text">wellness investment.</span></h2>
+      <p class="mt-5 text-white/70 leading-relaxed">A healthy mind, healthy emotions and a healthy attitude in a healthy body make a healthy, productive employee. A holistic approach addresses the factors underlying performance.</p>
+    </div>
+    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-3"><div class="reveal r1 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Improved productivity, efficiency and creativity</span></div><div class="reveal r2 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Reduced absenteeism and presenteeism</span></div><div class="reveal r3 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Improved employee loyalty and reliability</span></div><div class="reveal r4 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Reduced staff turnover</span></div><div class="reveal r1 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Lower stress and more resilience</span></div><div class="reveal r2 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Better communication and relationships</span></div><div class="reveal r3 flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 p-4"><i class="fas fa-arrow-trend-up text-ember-300"></i><span class="text-white/85 text-sm font-semibold">Higher company morale and drive</span></div></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="relative py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <div class="section-badge"><i class="fas fa-paper-plane text-xs"></i> Get in touch</div>
+      <h2 class="mt-5 font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink">Contact Us</h2>
+      <div class="accent-divider mx-auto mt-6"></div>
+      <p class="mt-6 text-lg text-ink-400">For any enquiries, send a few details and Dr Gullan's office will come back to you.</p>
+    </div>
+    <div class="mt-14 grid lg:grid-cols-5 gap-8">
+      <div class="reveal lg:col-span-2 relative overflow-hidden rounded-[28px] bg-ink text-white p-8 sm:p-10">
+        <div class="grid-tex absolute inset-0 pointer-events-none"></div>
+        <i class="fas fa-torii-gate absolute -right-6 -bottom-6 text-[12rem] text-white/5 pointer-events-none"></i>
+        <h3 class="relative font-display font-bold text-2xl">Life Dynamics Training</h3>
+        <p class="relative text-white/60 text-sm">Dr Steven Gullan</p>
+        <ul class="relative mt-8 space-y-6">
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl grad-bg flex items-center justify-center"><i class="fas fa-phone"></i></span><div><div class="text-xs uppercase tracking-[.14em] text-white/50 font-bold">Phone</div><a href="tel:+27823303857" class="block font-semibold hover:text-ember-300 transition">+27 82 330 3857</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl grad-bg flex items-center justify-center"><i class="fas fa-envelope"></i></span><div><div class="text-xs uppercase tracking-[.14em] text-white/50 font-bold">Email</div><a href="mailto:gateway@lifedynamics.co.za" class="block font-semibold hover:text-ember-300 transition break-all">gateway@lifedynamics.co.za</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl grad-bg flex items-center justify-center"><i class="fas fa-location-dot"></i></span><div><div class="text-xs uppercase tracking-[.14em] text-white/50 font-bold">Address</div><p class="font-semibold leading-snug">32A 11th Avenue, Parktown North, Johannesburg</p></div></li>
+        </ul>
+        <div class="relative mt-10 flex flex-wrap gap-3">
+          <a href="https://wa.me/27823303857?text=Hi%20Dr%20Gullan%2C%20I%27d%20like%20to%20find%20out%20about%20the%20next%20GATEWAY." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-5 py-3 text-sm font-bold hover:brightness-110 transition"><i class="fab fa-whatsapp text-lg"></i> WhatsApp</a>
+          <a href="https://www.facebook.com/drstevengullan" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/drstevengullan/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="reveal r2 lg:col-span-3 rounded-[28px] border border-mist-dark p-8 sm:p-10 space-y-5 bg-white shadow-xl shadow-ink/5" data-subject="Website enquiry" action="javascript:void(0)"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label class="label" for="c-name">Full name *</label><input id="c-name" name="Full name" class="field" required autocomplete="name"></div>
+          <div><label class="label" for="c-phone">Phone *</label><input id="c-phone" name="Phone" type="tel" class="field" required autocomplete="tel"></div>
+          <div><label class="label" for="c-email">Email *</label><input id="c-email" name="Email" type="email" class="field" required autocomplete="email"></div>
+          <div><label class="label" for="c-topic">I'm interested in</label>
+            <select id="c-topic" name="Interest" class="field">
+              <option>GATEWAY</option>
+              <option>Genesis / The Revelations</option>
+              <option>Relationship course</option>
+              <option>Successful Parenting</option>
+              <option>GATEWAY for Children or Teens</option>
+              <option>Firewalk Experience</option>
+              <option>Corporate programmes</option>
+              <option>Something else</option>
+            </select></div>
+        </div>
+        <div><label class="label" for="c-msg">How can we help? *</label><textarea id="c-msg" name="Message" rows="5" class="field" required placeholder="Tell us what you'd like to know."></textarea></div>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 9 + 2? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary w-full sm:w-auto rounded-full px-8 py-4 font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Send enquiry</button>
+        <p class="form-status rounded-xl bg-primary-50 text-primary-800 px-4 py-3 text-sm" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+<section class="fade-up" style="background:#e5e7eb;"><iframe src="https://www.google.com/maps?q=32A%2011th%20Avenue%2C%20Parktown%20North%2C%20Johannesburg%2C%20South%20Africa&output=embed" width="100%" height="400" style="border:0;display:block;" allowfullscreen loading="lazy" title="32A 11th Avenue, Parktown North, Johannesburg, South Africa"></iframe></section>
+<footer class="relative bg-ink-900 text-white/65 pt-20 pb-28 overflow-hidden">
+  <div class="grid-tex absolute inset-0 pointer-events-none opacity-60"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid md:grid-cols-12 gap-10">
+    <div class="md:col-span-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="./assets/mark-256.png" alt="Life Dynamics Training" class="brand-mark w-14 h-14">
+        <span class="leading-tight"><span class="block font-display font-bold text-white text-lg">Life Dynamics Training</span><span class="block text-[.65rem] font-bold uppercase tracking-[.18em] text-accent-300">Knowledge is power</span></span>
+      </a>
+      <p class="mt-6 text-sm leading-relaxed max-w-md">The leading-edge provider in human technology, development and personal transformation, with Dr Steven Gullan, creator of the GATEWAY programme.</p>
+    </div>
+    <div class="md:col-span-3">
+      <h4 class="font-display font-bold text-white">Programmes</h4>
+      <ul class="mt-5 space-y-2.5 text-sm">
+        <li><a href="gateway.html" class="hover:text-ember-300 transition">GATEWAY</a></li>
+        <li><a href="index.html#journey" class="hover:text-ember-300 transition">Genesis &amp; The Revelations</a></li>
+        <li><a href="successful-parenting.html" class="hover:text-ember-300 transition">Successful Parenting</a></li>
+        <li><a href="firewalk.html" class="hover:text-ember-300 transition">Firewalk Experience</a></li>
+        <li><a href="corporate.html" class="hover:text-ember-300 transition">Corporate programmes</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-2">
+      <h4 class="font-display font-bold text-white">Explore</h4>
+      <ul class="mt-5 space-y-2.5 text-sm">
+        <li><a href="index.html#about" class="hover:text-ember-300 transition">Dr Steven Gullan</a></li>
+        <li><a href="index.html#stories" class="hover:text-ember-300 transition">What people say</a></li>
+        <li><a href="index.html#downloads" class="hover:text-ember-300 transition">Brochures</a></li>
+        <li><a href="index.html#faq" class="hover:text-ember-300 transition">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-3">
+      <h4 class="font-display font-bold text-white">Contact</h4>
+      <ul class="mt-5 space-y-3 text-sm">
+        <li class="flex gap-3"><i class="fas fa-phone text-accent-300 mt-1"></i><a href="tel:+27823303857" class="hover:text-ember-300 transition">+27 82 330 3857</a></li>
+        <li class="flex gap-3"><i class="fas fa-envelope text-accent-300 mt-1"></i><a href="mailto:gateway@lifedynamics.co.za" class="hover:text-ember-300 transition break-all">gateway@lifedynamics.co.za</a></li>
+        <li class="flex gap-3"><i class="fas fa-location-dot text-accent-300 mt-1"></i><span>32A 11th Avenue, Parktown North, Johannesburg</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-white/45">
+    <p>&copy; 2026 Life Dynamics Training cc. All rights reserved.</p>
+    <p>Website by <a href="https://vantagepc.co.za" target="_blank" rel="noopener" class="text-white/70 hover:text-ember-300 transition">Vantage Point Consulting</a></p>
+  </div>
+</footer>
+
+<a id="wa-float" href="https://wa.me/27823303857?text=Hi%20Dr%20Gullan%2C%20I%27d%20like%20to%20find%20out%20about%20the%20next%20GATEWAY." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i><span class="wa-tip">Chat on WhatsApp</span></a>
+<button id="to-top" class="fixed left-[28px] bottom-[92px] z-40 w-11 h-11 rounded-full bg-ink text-white shadow-lg shadow-ink/30 hover:bg-accent" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+(function(){
+  var nav=document.getElementById('main-nav');
+  var toTop=document.getElementById('to-top');
+  function onScroll(){
+    var y=window.scrollY;
+    nav.classList.toggle('scrolled', y>80);
+    toTop.classList.toggle('show', y>600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var el=document.querySelector(id); if(!el) return;
+      e.preventDefault();
+      window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:'smooth'});
+    });
+  });
+
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobile-menu');
+  function setMenu(open){ menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); if(open) nav.classList.add('scrolled'); else onScroll(); }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('.mobile-link').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Count-up. Every figure is the client's own: founded 1988, 5 GATEWAY sessions, 5 cities, full money-back guarantee.
+  var cio=new IntersectionObserver(function(entries){ entries.forEach(function(e){
+    if(!e.isIntersecting) return; cio.unobserve(e.target);
+    var el=e.target, end=+el.dataset.count, start=end>1000?end-60:0, t0=null;
+    function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1400,1); el.textContent=Math.round(start+(end-start)*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }); },{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // Schedule bars: real session lengths from the GATEWAY brochure, on an 08:00-24:00 axis.
+  var sched=document.getElementById('sched');
+  if(sched){
+    var sio=new IntersectionObserver(function(entries){ entries.forEach(function(e){
+      if(!e.isIntersecting) return; sio.unobserve(e.target);
+      e.target.querySelectorAll('[data-w]').forEach(function(b,i){ setTimeout(function(){ b.style.width=b.dataset.w+'%'; }, i*150); });
+    }); },{threshold:.3});
+    sio.observe(sched);
+  }
+
+  // Seven-question self-check: the ring shows how many the visitor ticked (their answers, not a statistic).
+  var ring=document.getElementById('q-ring'), cnt=document.getElementById('q-count'), msg=document.getElementById('q-msg');
+  if(ring){
+    var cards=document.querySelectorAll('#q-list .q-card');
+    var msgs=['Start tapping the questions.','Even one "yes" is worth exploring.','There is more available to you.','GATEWAY was designed for exactly this.','GATEWAY was designed for exactly this.','It may be time for a fundamental shift.','It may be time for a fundamental shift.','You are ready for GATEWAY.'];
+    function upd(){ var n=0; cards.forEach(function(c){ if(c.getAttribute('aria-pressed')==='true') n++; }); cnt.textContent=n; ring.style.strokeDashoffset=(314.16*(1-n/7)).toFixed(2); msg.textContent=msgs[n]; }
+    cards.forEach(function(c){ c.addEventListener('click', function(){ c.setAttribute('aria-pressed', c.getAttribute('aria-pressed')==='true'?'false':'true'); upd(); }); });
+  }
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item=q.parentElement, open=!item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      item.classList.toggle('open', open); q.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // The form opens the visitor's mail client addressed to gateway@lifedynamics.co.za.
+  // The anti-spam listener (injected later) runs after this one and cancels the
+  // submit when it fails, so the hand-off waits a tick and checks defaultPrevented.
+  ['contact-form'].forEach(function(id){
+    var form=document.getElementById(id); if(!form) return;
+    var status=form.querySelector('.form-status');
+    form.addEventListener('submit', function(ev){
+      setTimeout(function(){
+        if(ev.defaultPrevented) return;
+        var lines=[];
+        Array.prototype.forEach.call(form.elements, function(el){
+          if(!el.name || el.name==='website_url_hp' || el.name==='antispam_answer' || el.type==='submit') return;
+          if(el.value.trim()) lines.push(el.name+': '+el.value.trim());
+        });
+        var who=(form.elements['Full name']||{}).value||'';
+        var subject=form.dataset.subject+(who?' from '+who:'');
+        window.location.href='mailto:gateway@lifedynamics.co.za?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+        status.textContent='Thank you. Your email app has opened with your enquiry addressed to gateway@lifedynamics.co.za. Just press send.';
+        status.classList.add('show');
+      }, 0);
+    });
+  });
+})();
+</script>
+<style>#main-nav:not(.scrolled){background:rgba(6,26,58,0.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}</style>
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=11;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- Chatbot Widget -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #da2727; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:all 0.3s; }
+  #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#da2727; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100vh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #chatbot-window.open { display:flex; }
+  #chat-header { background:#0a3c82; color:#fff; padding:16px 16px 12px; }
+  #chat-header h3 { margin:0; font-size:15px; font-weight:700; color:#fff; font-family:inherit; }
+  #chat-header p { margin:3px 0 0; font-size:11px; color:rgba(255,255,255,0.85); }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#da2727; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:all 0.2s; white-space:nowrap; }
+  .chat-chip:hover { background:#da2727; color:#fff; border-color:#da2727; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#da2727; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+
+  /* --- floating widget stack (standard across all builds) --- */
+  #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:148px !important; right:24px !important; z-index:999 !important; }
+  @media (max-width:640px) {
+    #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:144px !important; right:18px !important; }
+  }
+  /* stand down while the chat panel or a full-screen drawer is open */
+  body.chat-open #scrollTop, body.chat-open #scroll-top, body.chat-open .scroll-top, body.chat-open #backToTop, body.chat-open #back-to-top, body.chat-open .back-to-top
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+  body.overlay-open #scrollTop, body.overlay-open #scroll-top, body.overlay-open .scroll-top, body.overlay-open #backToTop, body.overlay-open #back-to-top, body.overlay-open .back-to-top,
+  body.overlay-open #chatbot-btn, body.overlay-open #chatbot-label, body.overlay-open #chatbot-window
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+</style>
+
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Life Dynamics Training"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Life Dynamics Training" style="width:84%;height:84%;object-fit:contain;border-radius:50%"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#da2727;">✕</span></button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <h3><span class="status"></span>Life Dynamics Training</h3>
+    <p>Usually replies instantly</p>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 Welcome to Life Dynamics Training — ask me about GATEWAY, our other courses, the firewalk or how to reach Dr Gullan — or type your own question below.</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Courses</button>
+    <button class="chat-chip" onclick="askChip('Who are you?')">About</button>
+    <button class="chat-chip" onclick="askChip('Where are you located?')">Location</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Life Dynamics Training! Life Dynamics Training, led by Dr Steven Gullan (Ph.D."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Life Dynamics Training. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: GATEWAY, Genesis and The Revelations, Relationship, communication and Getting Real courses, Successful Parenting, GATEWAY for Children and Teens, Firewalk Experience, Corporate programmes. Would you like details on any specific service?"}, {"keywords": ["gateway"], "answer": "GATEWAY: The life success course: three evenings and a weekend (Thursday, Friday, Saturday, Sunday and the following Tuesday), with a full money-back guarantee."}, {"keywords": ["genesis", "revelations"], "answer": "Genesis and The Revelations: The advanced graduate courses that complete the GATEWAY trilogy."}, {"keywords": ["relationship,", "communication", "getting", "real", "courses"], "answer": "Relationship, communication and Getting Real courses: Relationship, Love, Intimacy and Freedom; Bridges not Walls; Getting Real."}, {"keywords": ["successful", "parenting"], "answer": "Successful Parenting: A one-day programme, 9:00 am to 4:30 pm: practical parenting, proven methods, effective results."}, {"keywords": ["gateway", "children", "teens"], "answer": "GATEWAY for Children and Teens: For children 8 to 12 and teens 13 to 16 whose parents have completed GATEWAY."}, {"keywords": ["firewalk", "experience"], "answer": "Firewalk Experience: Walk over 5 m of glowing coals; presented for companies, clubs, charities and groups of around 20 or more."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline\">+27 82 330 3857</a><br>\u2709\ufe0f <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#da2727;text-decoration:underline\">gateway@lifedynamics.co.za</a><br>\ud83d\udccd 32A 11th Avenue, Parktown North, Johannesburg, South Africa"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline\">+27 82 330 3857</a> or email <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#da2727;text-decoration:underline\">gateway@lifedynamics.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline;font-weight:bold\">+27 82 330 3857</a>."}];
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  var _o=w.classList.contains('open');var _lg=document.getElementById('chatbot-btn-logo');if(_lg)_lg.style.display=_o?'none':'block';document.getElementById('chatbot-btn-close').style.display=_o?'block':'none';document.getElementById('chatbot-label').style.display=_o?'none':'block';document.body.classList.toggle('chat-open',_o);
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.textContent='Typing...';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function hideTyping(){
+  var t=document.getElementById('typing');
+  if(t)t.remove();
+}
+
+function findAnswer(q){
+  var ql=q.toLowerCase().split(/\s+/);
+  var best=null, bestScore=0;
+  for(var i=0;i<chatKB.length;i++){
+    var score=0;
+    var keys=chatKB[i].keywords;
+    for(var j=0;j<keys.length;j++){
+      for(var w=0;w<ql.length;w++){
+        if(ql[w]===keys[j] || ql[w].indexOf(keys[j])!==-1) score+=2;
+      }
+    }
+    if(score>bestScore){ bestScore=score; best=chatKB[i]; }
+  }
+  if(best && bestScore>0) return best.answer;
+  return "That\'s a great question! I might not have the full details on that, but our team can definitely help. Give us a call at +27 82 330 3857 or email gateway@lifedynamics.co.za and we\'ll get right back to you.";
+}
+
+function sendMsg(){
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  showTyping();
+  setTimeout(function(){
+    hideTyping();
+    addMsg('bot',findAnswer(q));
+  },800);
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+
+<script>
+(function(){
+  var b=document.body;
+  var sync=function(){ b.classList.toggle('overlay-open', b.style.overflow==='hidden'); };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(b, {attributes:true, attributeFilter:['style']});
+  }
+  sync();
+})();
+</script>
+
+</body>
+</html>
