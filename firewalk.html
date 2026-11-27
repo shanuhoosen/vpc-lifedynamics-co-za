@@ -24,9 +24,9 @@ tailwind.config = {
     extend: {
       colors: {
         primary: {DEFAULT:'#0a3c82', 50:'#eef4fc', 100:'#d6e4f7', 200:'#adc8ee', 300:'#7aa5e0', 400:'#3f78c9', 500:'#1a56a8', 600:'#0a3c82', 700:'#0a326b', 800:'#0a2a58', 900:'#081f42'},
-        accent:  {DEFAULT:'#da2727', 50:'#fdeeee', 100:'#fad4d4', 200:'#f4a9a9', 300:'#ec7575', 400:'#e44a4a', 500:'#da2727', 600:'#b81d1d', 700:'#931919', 800:'#761818', 900:'#5c1414'},
+        accent:  {DEFAULT:'#c21f1f', 50:'#fdeeee', 100:'#fad4d4', 200:'#f4a9a9', 300:'#ec7575', 400:'#e44a4a', 500:'#da2727', 600:'#b81d1d', 700:'#931919', 800:'#761818', 900:'#5c1414'},
         ember:   {DEFAULT:'#ff8a3d', 300:'#ffb27a', 500:'#ff8a3d', 600:'#f06a1a'},
-        ink:     {DEFAULT:'#061a3a', 900:'#030f24', 800:'#061a3a', 700:'#0c2550', 600:'#1b335e', 500:'#344a72', 400:'#5a6d8f'},
+        ink:     {DEFAULT:'#061a3a', 900:'#030f24', 800:'#061a3a', 700:'#0c2550', 600:'#1b335e', 500:'#344a72', 400:'#4b5e80'},
         mist:    {DEFAULT:'#f5f7fb', dark:'#e3e9f3'}
       },
       fontFamily: {
@@ -66,7 +66,7 @@ tailwind.config = {
 
   .grad-text { color:#c62828; }
   .glow-text { color:#ff8a3d; }
-  .grad-bg { background:linear-gradient(135deg,#da2727 0%,#e24a2c 55%,#ff8a3d 100%); }
+  .grad-bg { background:linear-gradient(135deg,#b81d1d 0%,#b5311a 55%,#a8420e 100%); }
   .navy-bg { background:linear-gradient(135deg,#1a56a8 0%,#0a3c82 55%,#081f42 100%); }
 
   /* Signature motif: light through the gate + rising embers */
@@ -123,7 +123,7 @@ tailwind.config = {
   #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
 
   /* Buttons */
-  .btn-primary { background:linear-gradient(135deg,#da2727,#e24a2c 60%,#f06a1a); color:#fff; box-shadow:0 4px 20px rgba(218,39,39,.4); transition:transform .25s ease, box-shadow .25s ease; }
+  .btn-primary { background:linear-gradient(135deg,#b81d1d,#b5311a 60%,#a8420e); color:#fff; box-shadow:0 4px 20px rgba(218,39,39,.4); transition:transform .25s ease, box-shadow .25s ease; }
   .btn-ink { background:#0a3c82; color:#fff; box-shadow:0 4px 20px rgba(10,60,130,.3); transition:transform .25s ease, box-shadow .25s ease, background .25s ease; }
   .btn-outline { border:2px solid rgba(255,255,255,.6); color:#fff; background:rgba(6,26,58,.45); transition:transform .25s ease, background .25s ease, border-color .25s ease; }
 
@@ -154,7 +154,7 @@ tailwind.config = {
   /* Schedule bars */
   .sched-row { display:grid; grid-template-columns:96px 1fr; align-items:center; gap:14px; }
   .sched-track { position:relative; height:38px; border-radius:10px; background:repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 calc(12.5% - 1px), rgba(255,255,255,.12) calc(12.5% - 1px) 12.5%); }
-  .sched-bar { position:absolute; top:5px; bottom:5px; border-radius:8px; width:0; background:linear-gradient(90deg,#ff8a3d,#da2727); box-shadow:0 6px 20px -6px rgba(255,90,74,.7); transition:width 1.4s cubic-bezier(.22,1,.36,1); display:flex; align-items:center; overflow:hidden; }
+  .sched-bar { position:absolute; top:5px; bottom:5px; border-radius:8px; width:0; background:linear-gradient(90deg,#c2410c,#b81d1d); box-shadow:0 6px 20px -6px rgba(184,29,29,.6); transition:width 1.4s cubic-bezier(.22,1,.36,1); display:flex; align-items:center; overflow:hidden; }
   .sched-bar b { font-size:.72rem; font-weight:700; color:#fff; padding:0 .6rem; white-space:nowrap; }
   @media (max-width:640px) { .sched-row { grid-template-columns:70px 1fr; } .sched-bar b { font-size:.62rem; padding:0 .35rem; } }
 
@@ -191,8 +191,8 @@ tailwind.config = {
   .marquee { display:flex; width:max-content; animation:marquee 70s linear infinite; }
   .marquee:hover { animation-play-state:paused; }
 
-  .faq-item .faq-answer { max-height:0; overflow:hidden; transition:max-height .45s cubic-bezier(.22,1,.36,1); }
-  .faq-item.open .faq-answer { max-height:520px; }
+  .faq-item .faq-answer { max-height:0; overflow:hidden; visibility:hidden; transition:max-height .45s cubic-bezier(.22,1,.36,1), visibility 0s linear .45s; }
+  .faq-item.open .faq-answer { max-height:520px; visibility:visible; transition:max-height .45s cubic-bezier(.22,1,.36,1), visibility 0s; }
   .faq-item .chev { transition: transform .35s ease; }
   .faq-item.open .chev { transform: rotate(180deg); }
   .faq-item.open { border-color:#adc8ee; box-shadow:0 12px 32px -14px rgba(10,60,130,.35); }
@@ -391,7 +391,7 @@ tailwind.config = {
           <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl grad-bg flex items-center justify-center"><i class="fas fa-location-dot"></i></span><div><div class="text-xs uppercase tracking-[.14em] text-white/50 font-bold">Address</div><p class="font-semibold leading-snug">32A 11th Avenue, Parktown North, Johannesburg</p></div></li>
         </ul>
         <div class="relative mt-10 flex flex-wrap gap-3">
-          <a href="https://wa.me/27823303857?text=Hi%20Dr%20Gullan%2C%20I%27d%20like%20to%20find%20out%20about%20the%20next%20GATEWAY." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-5 py-3 text-sm font-bold hover:brightness-110 transition"><i class="fab fa-whatsapp text-lg"></i> WhatsApp</a>
+          <a href="https://wa.me/27823303857?text=Hi%20Dr%20Gullan%2C%20I%27d%20like%20to%20find%20out%20about%20the%20next%20GATEWAY." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-[#075E54] text-white px-5 py-3 text-sm font-bold hover:brightness-110 transition"><i class="fab fa-whatsapp text-lg"></i> WhatsApp</a>
           <a href="https://www.facebook.com/drstevengullan" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="https://www.instagram.com/drstevengullan/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
         </div>
@@ -415,7 +415,7 @@ tailwind.config = {
             </select></div>
         </div>
         <div><label class="label" for="c-msg">How can we help? *</label><textarea id="c-msg" name="Message" rows="5" class="field" required placeholder="Tell us what you'd like to know."></textarea></div>
-        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 8 + 4? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary w-full sm:w-auto rounded-full px-8 py-4 font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Send enquiry</button>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 2 + 5? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary w-full sm:w-auto rounded-full px-8 py-4 font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Send enquiry</button>
         <p class="form-status rounded-xl bg-primary-50 text-primary-800 px-4 py-3 text-sm" role="status"></p>
       </form>
     </div>
@@ -463,7 +463,7 @@ tailwind.config = {
       </ul>
     </div>
   </div>
-  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-white/45">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-white/70">
     <p>&copy; 2026 Life Dynamics Training cc. All rights reserved.</p>
     <p>Website by <a href="https://vantagepc.co.za" target="_blank" rel="noopener" class="text-white/70 hover:text-ember-300 transition">Vantage Point Consulting</a></p>
   </div>
@@ -567,7 +567,7 @@ tailwind.config = {
 <script>
 (function(){
   var _lt=Date.now();
-  var _ans=12;
+  var _ans=7;
   document.querySelectorAll('form').forEach(function(f){
     f.addEventListener('submit',function(e){
       var hp=f.querySelector('[name="website_url_hp"]');
@@ -582,9 +582,9 @@ tailwind.config = {
 
 <!-- Chatbot Widget -->
 <style>
-  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #da2727; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #c21f1f; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
   #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
-  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#da2727; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#c21f1f; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
   #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
   #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100dvh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
   #chatbot-window.open { display:flex; }
@@ -595,15 +595,15 @@ tailwind.config = {
   #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
   .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
   .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
-  .chat-user { background:#da2727; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-user { background:#c21f1f; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
   .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
   #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
   .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:background-color .2s ease-out, border-color .2s ease-out, color .2s ease-out; white-space:nowrap; }
-  .chat-chip:hover { background:#da2727; color:#fff; border-color:#da2727; }
+  .chat-chip:hover { background:#c21f1f; color:#fff; border-color:#c21f1f; }
   #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
   #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
   #chat-input::placeholder { color:#94a3b8; }
-  #chat-send { background:#da2727; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send { background:#c21f1f; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
   #chat-send:hover { opacity:0.9; }
 
   /* --- floating widget stack (standard across all builds) --- */
@@ -619,7 +619,7 @@ tailwind.config = {
   { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
 </style>
 
-<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Life Dynamics Training"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Life Dynamics Training" style="width:84%;height:84%;object-fit:contain;border-radius:50%"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#da2727;">✕</span></button>
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Life Dynamics Training"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Life Dynamics Training" style="width:84%;height:84%;object-fit:contain;border-radius:50%"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#c21f1f;">✕</span></button>
 <div id="chatbot-window">
   <div id="chat-header">
     <h3><span class="status"></span>Life Dynamics Training</h3>
@@ -641,7 +641,7 @@ tailwind.config = {
 </div>
 
 <script>
-var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Life Dynamics Training! Life Dynamics Training, led by Dr Steven Gullan (Ph.D."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Life Dynamics Training. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: GATEWAY, Genesis and The Revelations, Relationship, communication and Getting Real courses, Successful Parenting, GATEWAY for Children and Teens, Firewalk Experience, Corporate programmes. Would you like details on any specific service?"}, {"keywords": ["gateway"], "answer": "GATEWAY: The life success course: three evenings and a weekend (Thursday, Friday, Saturday, Sunday and the following Tuesday), with a full money-back guarantee."}, {"keywords": ["genesis", "revelations"], "answer": "Genesis and The Revelations: The advanced graduate courses that complete the GATEWAY trilogy."}, {"keywords": ["relationship,", "communication", "getting", "real", "courses"], "answer": "Relationship, communication and Getting Real courses: Relationship, Love, Intimacy and Freedom; Bridges not Walls; Getting Real."}, {"keywords": ["successful", "parenting"], "answer": "Successful Parenting: A one-day programme, 9:00 am to 4:30 pm: practical parenting, proven methods, effective results."}, {"keywords": ["gateway", "children", "teens"], "answer": "GATEWAY for Children and Teens: For children 8 to 12 and teens 13 to 16 whose parents have completed GATEWAY."}, {"keywords": ["firewalk", "experience"], "answer": "Firewalk Experience: Walk over 5 m of glowing coals; presented for companies, clubs, charities and groups of around 20 or more."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline\">+27 82 330 3857</a><br>\u2709\ufe0f <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#da2727;text-decoration:underline\">gateway@lifedynamics.co.za</a><br>\ud83d\udccd 32A 11th Avenue, Parktown North, Johannesburg, South Africa"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline\">+27 82 330 3857</a> or email <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#da2727;text-decoration:underline\">gateway@lifedynamics.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27823303857\" style=\"color:#da2727;text-decoration:underline;font-weight:bold\">+27 82 330 3857</a>."}];
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Life Dynamics Training! Life Dynamics Training, led by Dr Steven Gullan (Ph.D."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Life Dynamics Training. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: GATEWAY, Genesis and The Revelations, Relationship, communication and Getting Real courses, Successful Parenting, GATEWAY for Children and Teens, Firewalk Experience, Corporate programmes. Would you like details on any specific service?"}, {"keywords": ["gateway"], "answer": "GATEWAY: The life success course: three evenings and a weekend (Thursday, Friday, Saturday, Sunday and the following Tuesday), with a full money-back guarantee."}, {"keywords": ["genesis", "revelations"], "answer": "Genesis and The Revelations: The advanced graduate courses that complete the GATEWAY trilogy."}, {"keywords": ["relationship,", "communication", "getting", "real", "courses"], "answer": "Relationship, communication and Getting Real courses: Relationship, Love, Intimacy and Freedom; Bridges not Walls; Getting Real."}, {"keywords": ["successful", "parenting"], "answer": "Successful Parenting: A one-day programme, 9:00 am to 4:30 pm: practical parenting, proven methods, effective results."}, {"keywords": ["gateway", "children", "teens"], "answer": "GATEWAY for Children and Teens: For children 8 to 12 and teens 13 to 16 whose parents have completed GATEWAY."}, {"keywords": ["firewalk", "experience"], "answer": "Firewalk Experience: Walk over 5 m of glowing coals; presented for companies, clubs, charities and groups of around 20 or more."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27823303857\" style=\"color:#c21f1f;text-decoration:underline\">+27 82 330 3857</a><br>\u2709\ufe0f <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#c21f1f;text-decoration:underline\">gateway@lifedynamics.co.za</a><br>\ud83d\udccd 32A 11th Avenue, Parktown North, Johannesburg, South Africa"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27823303857\" style=\"color:#c21f1f;text-decoration:underline\">+27 82 330 3857</a> or email <a href=\"mailto:gateway@lifedynamics.co.za\" style=\"color:#c21f1f;text-decoration:underline\">gateway@lifedynamics.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27823303857\" style=\"color:#c21f1f;text-decoration:underline;font-weight:bold\">+27 82 330 3857</a>."}];
 
 function toggleChat(){
   var w=document.getElementById('chatbot-window');
