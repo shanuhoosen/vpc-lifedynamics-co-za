@@ -412,7 +412,7 @@ tailwind.config = {
     <div class="mt-16 grid lg:grid-cols-2 gap-14 items-center">
       <div class="hub reveal">
         <svg class="links" viewBox="0 0 100 100" aria-hidden="true">
-          <defs><linearGradient id="hubgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3c82"/><stop offset="1" stop-color="#da2727"/></linearGradient></defs>
+          <defs><linearGradient id="hubgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100"><stop offset="0" stop-color="#0a3c82"/><stop offset="1" stop-color="#da2727"/></linearGradient></defs>
           <line x1="50" y1="50" x2="50" y2="11"/><line x1="50" y1="50" x2="84" y2="30"/><line x1="50" y1="50" x2="84" y2="70"/>
           <line x1="50" y1="50" x2="50" y2="89"/><line x1="50" y1="50" x2="16" y2="70"/><line x1="50" y1="50" x2="16" y2="30"/>
         </svg>
@@ -785,7 +785,7 @@ tailwind.config = {
             </select></div>
         </div>
         <div><label class="label" for="c-msg">How can we help? *</label><textarea id="c-msg" name="Message" rows="5" class="field" required placeholder="Tell us what you'd like to know."></textarea></div>
-        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 6 + 4? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary w-full sm:w-auto rounded-full px-8 py-4 font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Send enquiry</button>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 9 + 2? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn-primary w-full sm:w-auto rounded-full px-8 py-4 font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Send enquiry</button>
         <p class="form-status rounded-xl bg-primary-50 text-primary-800 px-4 py-3 text-sm" role="status"></p>
       </form>
     </div>
@@ -937,7 +937,7 @@ tailwind.config = {
 <script>
 (function(){
   var _lt=Date.now();
-  var _ans=10;
+  var _ans=11;
   document.querySelectorAll('form').forEach(function(f){
     f.addEventListener('submit',function(e){
       var hp=f.querySelector('[name="website_url_hp"]');
